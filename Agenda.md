@@ -37,9 +37,17 @@ nueva_agenda.guardar()
 
 ## Documentación de métodos
 ### Agenda.__init__() _constructor_
-Crea un nuevo objeto agenda incializado con los campos provistos como argumentos.
+Crea un nuevo objeto agenda bajo el nombre provisto como argumento.
 #### Parámetros
 - **nombre** -> str  
+#### Atributos
+- nombre -> str : Nombre de la agenda
+- contactos -> list : Lista de contactos
+- archivo -> str : Nombre de archivo
   
 ### cargar()
-Carga lista de contactos desde un archivo creado previamente (en caso de existir). Utiliza el nombre de la agenda para localizar los archivos
+Carga lista de contactos desde un archivo creado previamente (en caso de existir). Utiliza el nombre de la agenda para localizar los archivos guardados previamente.
+#### Parametros
+() : Ninguno
+#### Valor de retorno
+() : Ninguno
