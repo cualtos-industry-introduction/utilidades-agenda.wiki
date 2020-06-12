@@ -36,3 +36,12 @@ info = nuevo_contacto.obtenerDatos()
 print(info)
 >>> {"nombre": "Juan", "empresa": "ABC", "correo": "juan@abc.com", "telefono": "0000000000", "nota": ""}
 ```
+
+## Documentación de métodos
+
+- **info** -> dict ->
+    - nombre -> str
+    - empresa -> str
+    - correo -> str
+    - telefono -> str
+    - nota -> str
