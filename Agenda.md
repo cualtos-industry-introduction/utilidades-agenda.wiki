@@ -48,6 +48,23 @@ Crea un nuevo objeto agenda bajo el nombre provisto como argumento.
 ### cargar()
 Carga lista de contactos desde un archivo creado previamente (en caso de existir). Utiliza el nombre de la agenda para localizar los archivos guardados previamente.
 #### Parametros
-() : Ninguno
+- () -> Ninguno
 #### Valor de retorno
-() : Ninguno
+- () -> Ninguno
+
+### guardar()
+Guarda lista de contactos a un archivo utilizando el nombre de la agenda como identificador, en caso de no existir ningún archivo con ese nombre, lo crea automáticamente, en caso de existir, sobreescribe su contenido.
+#### Parametros
+- () -> Ninguno
+#### Valor de retorno
+- () -> Ninguno
+
+### agregarContacto()
+Agrega un nuevo contacto a la lista de contactos interna
+#### Parametros
+- **contacto** -> `str` : Nombre del contacto
+- **contacto** -> `Contacto` : Contacto existente
+#### Valor de retorno
+- () -> Ninguno
+#### Excepciones
+- `TypeError` : Devuelve este error cuando se proporciona un tipo de dato no válido
